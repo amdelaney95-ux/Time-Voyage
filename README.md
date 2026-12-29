@@ -10,7 +10,7 @@ It's hosted the same way as Captain's Count, Witchy Words, Rummikub and Hand & F
 from the `main` branch, with `index.html` at the top of the repo. Nothing here is written by hand:
 it's all built from the game's project folder (`time-voyage`), so change the project, not this repo.
 
-This is v0.47.0, with 1001 of your recordings.
+This is v0.47.0, with 1059 of your recordings.
 
 ---
 
@@ -24,7 +24,7 @@ This is v0.47.0, with 1001 of your recordings.
 - **iPad (Safari):** open the address, tap **Share** → **Add to Home Screen**.
 
 Open it once with internet after installing. It saves the game and all the recordings (about
-46 MB) on the device, and from then on it plays without internet. Grown-ups → *The web
+53 MB) on the device, and from then on it plays without internet. Grown-ups → *The web
 app* shows how far the saving has got.
 
 ## Updating it
